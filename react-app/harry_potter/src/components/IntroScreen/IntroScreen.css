@@ -1,0 +1,156 @@
+.intro-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(to bottom right, rgba(15, 23, 42, 0.82), rgba(30, 27, 75, 0.82), rgba(88, 28, 135, 0.82)),
+    url('../../assets/practicehat.jpg') center / cover no-repeat;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.intro-container {
+  max-width: 720px;
+  width: 100%;
+}
+
+.intro-hero {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.intro-star-icon {
+  width: 56px;
+  height: 56px;
+  color: rgb(251, 191, 36);
+  margin: 0 auto 12px;
+  display: block;
+}
+
+.intro-title {
+  font-size: 42px;
+  font-weight: bold;
+  background: linear-gradient(to right, rgb(251, 191, 36), rgb(253, 224, 71));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0 0 8px;
+}
+
+.intro-subtitle {
+  font-size: 18px;
+  color: rgb(196, 181, 253);
+  line-height: 1.5;
+}
+
+.intro-card {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(168, 85, 247, 0.5);
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.intro-card-heading {
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(251, 146, 60);
+  margin-bottom: 16px;
+}
+
+.intro-card-body {
+  color: rgb(226, 232, 240);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.intro-card-body--secondary {
+  color: rgb(203, 213, 225);
+  margin-top: 0;
+}
+
+.highlight-gold {
+  color: rgb(251, 191, 36);
+  font-weight: bold;
+}
+
+.text-white {
+  color: white;
+}
+
+.badge-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 480px) {
+  .badge-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.badge {
+  border-radius: 8px;
+  padding: 14px;
+  text-align: center;
+  border: 1px solid;
+}
+
+.badge--blue {
+  background: rgba(59, 130, 246, 0.2);
+  border-color: rgba(59, 130, 246, 0.4);
+  color: rgb(96, 165, 250);
+}
+
+.badge--gold {
+  background: rgba(251, 191, 36, 0.15);
+  border-color: rgba(251, 191, 36, 0.4);
+  color: rgb(251, 191, 36);
+}
+
+.badge--green {
+  background: rgba(16, 185, 129, 0.15);
+  border-color: rgba(16, 185, 129, 0.4);
+  color: rgb(16, 185, 129);
+}
+
+.badge__icon {
+  width: 22px;
+  height: 22px;
+  margin: 0 auto 6px;
+  display: block;
+}
+
+.badge__label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  width: 100%;
+  background: linear-gradient(to right, rgb(217, 119, 6), rgb(234, 179, 8));
+  color: rgb(17, 24, 39);
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.15s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.03);
+}
+
+.btn-primary__icon {
+  width: 20px;
+  height: 20px;
+}

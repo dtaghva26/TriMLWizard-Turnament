@@ -1,0 +1,151 @@
+.result-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(to bottom right, rgba(15, 23, 42, 0.82), rgba(30, 27, 75, 0.82), rgba(88, 28, 135, 0.82)),
+    url('../../assets/practicehat.jpg') center / cover no-repeat;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.result-container {
+  max-width: 720px;
+  width: 100%;
+}
+
+.result-hero {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.result-hero__icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 16px;
+  display: block;
+}
+
+.result-hero__icon--pass {
+  color: rgb(16, 185, 129);
+}
+
+.result-hero__icon--fail {
+  color: rgb(239, 68, 68);
+}
+
+.result-hero__title {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0 0 8px;
+  line-height: 1.2;
+}
+
+.result-hero__title--pass {
+  color: rgb(251, 191, 36);
+}
+
+.result-hero__title--fail {
+  color: rgb(148, 163, 184);
+}
+
+.result-hero__subtitle {
+  color: rgb(196, 181, 253);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.score-card {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(10px);
+  border: 2px solid;
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.score-card--pass {
+  border-color: rgba(16, 185, 129, 0.5);
+}
+
+.score-card--fail {
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+.score-card__label {
+  color: rgb(148, 163, 184);
+  margin-bottom: 6px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.score-card__number {
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+.score-card__number--pass {
+  color: rgb(16, 185, 129);
+}
+
+.score-card__number--fail {
+  color: rgb(239, 68, 68);
+}
+
+.score-card__total {
+  font-size: 24px;
+  color: rgb(100, 116, 139);
+}
+
+.score-card__quote {
+  margin-top: 20px;
+  color: rgb(203, 213, 225);
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.btn-qualify {
+  width: 100%;
+  background: linear-gradient(to right, rgb(217, 119, 6), rgb(234, 179, 8));
+  color: rgb(17, 24, 39);
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.15s ease;
+}
+
+.btn-qualify:hover {
+  transform: scale(1.03);
+}
+
+.btn-qualify__icon {
+  width: 20px;
+  height: 20px;
+}
+
+.btn-retry {
+  width: 100%;
+  background: linear-gradient(to right, rgb(126, 34, 206), rgb(79, 70, 229));
+  color: white;
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 17px;
+  transition: transform 0.15s ease;
+}
+
+.btn-retry:hover {
+  transform: scale(1.03);
+}
