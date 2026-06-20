@@ -2,13 +2,21 @@ name: Deploy React App
 on:
   push:
     branches: [main]
+
 permissions:
   contents: write
   pages: write
   id-token: write
+
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    
+    # This forces ALL steps in this job to run inside your specific folder
+    defaults:
+      run:
+        working-directory: reactapp/harrypotter
+
     steps:
       - uses: actions/checkout@v4
 
@@ -16,21 +24,16 @@ jobs:
         with:
           node-version: '20'
           cache: 'npm'
-          # Tells the cache where to find package-lock.json
           cache-dependency-path: react-app/harrypotter/package-lock.json
 
-      # 1. Install and Build inside the specific subfolders
       - name: Install Dependencies
         run: npm ci
-        working-directory: reactapp/harrypotter
 
-      # 2. Build the project inside the specific subfolders
       - name: Build Project
         run: npm run build
-        working-directory: reactapp/harrypotter
 
-      # 3. Deploy pointing to the nested build folder
-      - uses: JamesIves/github-pages-deploy-action@v4
+      - name: Deploy to GitHub Pages
+        uses: JamesIves/github-pages-deploy-action@v4
         with:
-          folder: reactapp/harrypotter/build # Path to the build output
+          folder: react-app/harrypotter/build
           branch: gh-pages
