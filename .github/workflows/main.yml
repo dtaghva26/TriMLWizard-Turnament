@@ -12,7 +12,6 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     
-    # This forces ALL steps in this job to run inside your specific folder
     defaults:
       run:
         working-directory: reactapp/harrypotter
@@ -22,9 +21,10 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22' # Upgraded to avoid the deprecation crash
           cache: 'npm'
-          cache-dependency-path: react-app/harrypotter/package-lock.json
+          # This line tells the cacher EXACTLY where to look
+          cache-dependency-path: reactapp/harrypotter/package-lock.json
 
       - name: Install Dependencies
         run: npm ci
@@ -35,5 +35,5 @@ jobs:
       - name: Deploy to GitHub Pages
         uses: JamesIves/github-pages-deploy-action@v4
         with:
-          folder: react-app/harrypotter/build
+          folder: reactapp/harrypotter/build
           branch: gh-pages
